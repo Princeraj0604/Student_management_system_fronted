@@ -1,0 +1,89 @@
+/* AddStudent.css */
+.add-student-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Form Card */
+.student-form {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.form-title {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 30px;
+}
+
+/* Grid Layout */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Focus Effect */
+.form-input:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 14px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.submit-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* AddStudent.css me ye CSS add karo */
+.cancel-btn {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  background: #6c757d;
+  color: white;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #5a6268;
+}
